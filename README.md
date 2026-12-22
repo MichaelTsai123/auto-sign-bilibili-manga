@@ -1,3 +1,15 @@
+## 本 fork 差異
+
+本 fork 現行使用 cookie 簽到（`manga_cookie_signin.py`），不再以下方上游的帳號密碼登入方式為主。
+
+- 排程：台北時間每日 02:00（GitHub Actions workflow `manga-cookie-signin.yml`）
+- Cookie 來源：GitHub Actions Secret `BILI_COOKIE`（僅名稱，值請自行設定於 Secrets）
+- 重複簽到（當日已簽到）視為成功，不視為失敗
+
+以下為上游原文，保留不改。
+
+---
+
 # Bilibili-Manga  漫画自动签到
 
 ### 这个程序有什么用?
